@@ -1,0 +1,10 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Miles\tKilometers" << endl;
+    for (int i = 1; i <= 10; i++) {
+        cout << i << "\t" << i * 1.609 << endl;
+    }
+    return 0;
+}
